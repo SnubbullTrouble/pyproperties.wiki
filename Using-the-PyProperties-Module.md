@@ -39,7 +39,7 @@ Properties are not written to a file until the write method is called by your pr
 pyproperties.write_properties()
 ```
 
-## .properties.toml Format
+# The .properties.toml Format
 The format of the file will look like:
 
 ```
