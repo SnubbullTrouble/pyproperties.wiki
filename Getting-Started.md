@@ -18,5 +18,5 @@ from pyproperties.pyproperties import PyProperties
 If you copied /pyproperties to your site-packages folder, use:
 
 ```
-from pyproperties.pyproperties import PyProperties
+from pyproperties import PyProperties
 ```
